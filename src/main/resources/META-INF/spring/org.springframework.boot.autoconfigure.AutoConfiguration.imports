@@ -1,0 +1,3 @@
+com.preschool.maskingstarter.config.JacksonConfiguration
+com.preschool.maskingstarter.config.MaskingFeignAutoConfiguration
+com.preschool.maskingstarter.config.MaskingWebAutoConfiguration
