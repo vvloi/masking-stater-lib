@@ -35,7 +35,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.YOUR_USERNAME:masking-starter:v1.0.0'
+    implementation 'com.github.vvloi:masking-starter-lib:v1.0.0'
 }
 ```
 
