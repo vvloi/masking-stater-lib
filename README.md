@@ -3,7 +3,7 @@
 ![Java 21](https://img.shields.io/badge/Java-21-orange?style=flat-square&logo=openjdk)
 ![Spring Boot 3](https://img.shields.io/badge/Spring%20Boot-3.2-green?style=flat-square&logo=springboot)
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square)
-[![](https://jitpack.io/v/YOUR_USERNAME/masking-starter.svg)](https://jitpack.io/#YOUR_USERNAME/masking-starter)
+[![](https://jitpack.io/v/vvloi/masking-starter-lib.svg)](https://jitpack.io/#vvloi/masking-starter-lib)
 
 > **Log everything, leak nothing.** 🛡️
 
@@ -50,13 +50,13 @@ dependencies {
 </repositories>
 
 <dependency>
-    <groupId>com.github.YOUR_USERNAME</groupId>
-    <artifactId>masking-starter</artifactId>
+    <groupId>com.github.vvloi</groupId>
+    <artifactId>masking-starter-lib</artifactId>
     <version>v1.0.0</version>
 </dependency>
 ```
 
-> 📝 **Note:** Replace `YOUR_USERNAME` with the GitHub username and `v1.0.0` with the [latest release tag](https://github.com/YOUR_USERNAME/masking-starter/releases).
+> 📝 **Note:** Replace `v1.0.0` with the [latest release tag](https://github.com/vvloi/masking-starter-lib/releases) if needed.
 
 ---
 
